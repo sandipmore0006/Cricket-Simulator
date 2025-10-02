@@ -41,6 +41,9 @@ build/Release
 node_modules/
 jspm_packages/
 
+#Output Directory
+output/
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
